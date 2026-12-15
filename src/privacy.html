@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+<title>Privacy policy | Kingfisher</title>
+<meta name="description" content="What the Kingfisher Android app and this website do and do not do with your data.">
+<link rel="canonical" href="https://{{domain}}/privacy.html">
+</head>
+<body>
+{{> nav}}
+<main id="main" class="doc"><div class="wrap">
+  <h1>Privacy policy</h1>
+  <p class="stamp">Effective {{date}}. Applies to the Kingfisher app and this website.</p>
+  <div class="prose">
+    <p>Kingfisher streams video and sound from your phone to a destination you choose. This policy explains what the app and this website do with information. In short: Kingfisher has no accounts and runs no servers that receive your data, and your stream goes only to the address you enter.</p>
+
+    <h2>What the app handles</h2>
+    <ul>
+      <li><b>Camera and microphone.</b> Video and audio are captured only while the app is open or while a stream is running, and are encoded and sent to the destination you configure, such as YouTube. They are not sent to the Kingfisher project or to anyone else.</li>
+      <li><b>Stream key and custom address.</b> Stored on your phone, encrypted with a key held in the Android Keystore. They never leave the phone except as part of connecting to the destination you set.</li>
+      <li><b>Settings.</b> Your choices of protocol, codec, resolution, frame rate, bitrate, orientation and icon are stored on the phone.</li>
+      <li><b>Temperature.</b> The app reads Android's thermal status and the battery temperature on the phone to protect the stream. These readings are used on the phone and are not stored or sent.</li>
+    </ul>
+
+    <h2>What the app sends, and to whom</h2>
+    <p>Your video and audio, and the connection details needed to deliver them, go to the destination address you entered. That destination, for example YouTube, handles the stream under its own terms and privacy policy. When Kingfisher uploads HLS segments, the request includes a User-Agent that names the app, its version, and your device manufacturer and model. Kingfisher does not send this information anywhere else.</p>
+    <p>The app contains no analytics, advertising or crash-reporting libraries, and does not create accounts. App data is excluded from Android cloud backup, so your stream key is not copied into backups.</p>
+
+    <h2>Permissions</h2>
+    <div class="tblwrap"><table>
+      <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td>Camera</td><td>To show the preview and capture video.</td></tr>
+        <tr><td>Microphone</td><td>To capture audio for the stream.</td></tr>
+        <tr><td>Network and network state</td><td>To send the stream and to detect a lost connection.</td></tr>
+        <tr><td>Foreground service (camera, microphone)</td><td>To keep streaming while the screen is off or another app is in front.</td></tr>
+        <tr><td>Notifications</td><td>To show the ongoing notification that a stream is running.</td></tr>
+        <tr><td>Wake lock</td><td>To keep the stream running while the screen is off.</td></tr>
+      </tbody></table></div>
+
+    <h2>Retention and deletion</h2>
+    <p>Because the app keeps its data only on your phone, you control it. Clearing the app's storage in Android settings or uninstalling the app removes your settings and stream key. Kingfisher does not record or keep your stream. If you stream to YouTube, YouTube may keep it according to your channel settings.</p>
+
+    <h2>This website</h2>
+    <p>This website sets no cookies, runs no analytics and loads no scripts, fonts or images from other sites. It is hosted on GitHub Pages, and GitHub may record technical data such as your IP address when you visit, as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Kingfisher does not receive that data.</p>
+
+    <h2>Children</h2>
+    <p>Kingfisher is a general-purpose tool and is not directed at children. It collects no personal information from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version is posted here with a new effective date.</p>
+
+    {{#contact_email}}<h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:{{contact_email}}">{{contact_email}}</a>.</p>{{/contact_email}}
+    {{^contact_email}}{{#app_repo}}<h2>Contact</h2>
+    <p>Questions about this policy: open an issue in the <a href="{{app_repo}}">project repository</a>.</p>{{/app_repo}}{{/contact_email}}
+  </div>
+</div></main>
+{{> footer}}
+</body>
+</html>

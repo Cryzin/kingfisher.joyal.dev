@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+{{> head}}
+<title>Kingfisher: live streaming from your Android phone to YouTube</title>
+<meta name="description" content="Kingfisher is a live streaming app for Android. Stream your camera to YouTube over RTMPS, RTMP or HLS, encode with H.264 or H.265, and switch between every lens on your phone.">
+<link rel="canonical" href="https://{{domain}}/">
+<link rel="preload" as="image" href="/img/concert-portrait.jpg" fetchpriority="high">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kingfisher">
+<meta property="og:title" content="Kingfisher: live streaming from your Android phone">
+<meta property="og:description" content="RTMPS, RTMP and HLS. H.264 and H.265. Every lens your phone has.">
+<meta property="og:url" content="https://{{domain}}/">
+<meta property="og:image" content="https://{{domain}}/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Kingfisher logo beside the words Live streaming for Android">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kingfisher","applicationCategory":"MultimediaApplication","operatingSystem":"Android 8.0 or later","url":"https://{{domain}}/","image":"https://{{domain}}/img/logo-512.png","description":"Live streaming app for Android with RTMPS, RTMP and HLS output, H.264 and H.265 encoding."}</script>
+</head>
+<body id="top">
+{{> nav}}
+<main id="main">
+
+<header class="hero">
+  <svg class="ring" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3A2FD0"/><stop offset=".5" stop-color="#2F7BFF"/><stop offset="1" stop-color="#7CFFE6"/></linearGradient></defs>
+    <path d="M200 20 A180 180 0 0 1 380 200" fill="none" stroke="url(#rg)" stroke-width="9" stroke-linecap="round" opacity=".55"/>
+    <path d="M330 330 A180 180 0 0 1 120 372" fill="none" stroke="url(#rg)" stroke-width="9" stroke-linecap="round" opacity=".35"/></svg>
+  <div class="wrap">
+    <div>
+      <h1>Go live from your phone. <span class="grad">Straight to YouTube.</span></h1>
+      <p class="lead">Kingfisher is a live streaming app for Android. Stream your camera to YouTube over RTMPS, RTMP or HLS, encode with H.264 or H.265, and switch between every lens on your phone.</p>
+      <div class="cta"><a class="b p" id="get" href="#download">Get Kingfisher</a><a class="b s" href="#features">See features</a></div>
+      <ul class="facts"><li><b>3</b> protocols</li><li><b>2</b> codecs</li><li><b>Android 8.0+</b></li><li><b>Rust</b> HLS core</li></ul>
+    </div>
+    <div class="herophones">
+      {{> phone_port_live}}
+    </div>
+  </div>
+</header>
+
+<section class="band" id="features"><div class="wrap">
+  <span class="eyebrow">Features</span>
+  <h2>Everything a live stream needs, nothing that gets in the way.</h2>
+  <p class="sub">The camera preview fills the whole screen. Tap it to bring up the controls. Once you are live, they hide again after a few seconds.</p>
+  <div class="grid g3">
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M8 16l3-4 2 3 2-2 3 3"/></svg></div><h3>Full-screen preview</h3><p>The preview uses the whole screen. Controls appear when you tap and hide on their own while you are live.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0"/><path d="M7.5 12a4.5 4.5 0 0 1 9 0"/><circle cx="12" cy="12" r="1.2"/><path d="M12 14v6"/></svg></div><h3>RTMPS, RTMP and HLS</h3><p>RTMPS is the default. Use HLS for segmented HTTPS uploads, or plain RTMP on networks that block the encrypted port.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M7 5v4M12 5v4M17 5v4"/></svg></div><h3>H.264 or H.265</h3><p>H.265 is the default and uses less bandwidth for the same picture quality. If your phone or the destination does not accept it, switch to H.264.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div><h3>Every lens</h3><p>One tap each for the ultra wide, main, telephoto and front cameras, based on what your phone reports. Pinch to zoom for anything in between.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 18V9M10 18V5M16 18v-7M22 18H2"/></svg></div><h3>Bitrate control</h3><p>Choose a resolution and frame rate and the bitrate follows YouTube's published recommendation. Override it with the slider, or type an exact value in kbps.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M14 14.5V5a2 2 0 0 0-4 0v9.5a4 4 0 1 0 4 0z"/><path d="M12 9v7"/></svg></div><h3>Thermal protection</h3><p>On a long stream, Kingfisher lowers resolution, frame rate and bitrate if the phone overheats, and restores them when it cools.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M10 18h4"/></svg></div><h3>Vertical or horizontal</h3><p>Follow the phone, or lock the stream to vertical or horizontal. Orientation is locked while you are live, so the picture never flips mid-stream.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></div><h3>Any destination</h3><p>YouTube by default. For other services, enter a custom RTMP, RTMPS or HLS address and put {key} where your stream key belongs.</p></div>
+    <div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>Private by design</h3><p>No account and no tracking. Your stream key is encrypted on the phone with a key held in the Android Keystore.</p></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="streaming"><div class="wrap">
+  <span class="eyebrow">Streaming</span>
+  <h2>Three protocols. RTMPS with H.265 is the default.</h2>
+  <p class="sub">RTMPS is encrypted and low latency. HLS uploads short segments over HTTPS, which suits networks that handle long-lived connections poorly. All three protocols work with either codec.</p>
+  <div class="grid g3">
+    <div class="card main"><h3>RTMPS</h3><p>Encrypted RTMP. H.265 goes over Enhanced RTMP.</p><span class="pilltag">default</span></div>
+    <div class="card"><h3>HLS</h3><p>MPEG-TS segments of about two seconds, cut on keyframes and uploaded over HTTPS in order, with automatic retries and an optional backup ingest.</p></div>
+    <div class="card"><h3>RTMP</h3><p>Plain RTMP for networks that block the encrypted port.</p></div>
+  </div>
+  <div class="tblwrap"><table>
+    <thead><tr><th>Protocol</th><th>H.264</th><th>H.265</th><th>Transport</th></tr></thead>
+    <tbody>
+      <tr><td>RTMPS</td><td class="y">Yes</td><td class="y">Yes</td><td>TLS over TCP</td></tr>
+      <tr><td>RTMP</td><td class="y">Yes</td><td class="y">Yes</td><td>TCP</td></tr>
+      <tr><td>HLS</td><td class="y">Yes</td><td class="y">Yes</td><td>HTTPS PUT, MPEG-TS segments</td></tr>
+    </tbody></table></div>
+  <p class="note">H.265 requires a hardware encoder on your phone and support on the receiving end. YouTube's documentation lists H.265 for RTMP and RTMPS (see <a href="https://support.google.com/youtube/answer/2853702">YouTube's live encoder settings</a>). If a stream fails to start with H.265, switch to H.264 in Settings.</p>
+</div></section>
+
+<section class="band" id="camera"><div class="wrap">
+  <span class="eyebrow">Camera</span>
+  <h2>Every lens your phone has, one tap each.</h2>
+  <p class="sub">Each lens button sets the zoom ratio, and the phone switches to the matching physical camera. Pinch the preview or drag the slider for anything in between. Only the lenses your phone reports get a button: a phone with a main and an ultra wide camera shows two, and a flagship with two telephoto cameras shows four.</p>
+  <div class="lensrow">
+    <div class="lens"><b>0.6x</b><span>Ultra wide</span></div>
+    <div class="lens"><b>1x</b><span>Main</span></div>
+    <div class="lens"><b>3x</b><span>Telephoto</span></div>
+    <div class="lens"><b>5x</b><span>Long telephoto</span></div>
+    <div class="lens"><b>Front</b><span>Selfie camera</span></div>
+  </div>
+  <p class="note">Kingfisher uses the Android Camera2 interface through the RootEncoder library, which gives direct control over lens choice, zoom and frame rate.</p>
+</div></section>
+
+<section class="band alt" id="screens"><div class="wrap">
+  <span class="eyebrow">Screens</span>
+  <h2>Dark by design.</h2>
+  <p class="sub">Illustrations of the app's layout, not screenshots. The preview fills the screen and the controls sit on top of it.</p>
+  <div class="phones">
+    <figure class="fig">{{> phone_port_clean}}<figcaption>Full-screen preview. Tap anywhere to bring up the controls.</figcaption></figure>
+    <figure class="fig">{{> phone_port_live}}<figcaption>Controls open during a live stream: zoom, lenses, bitrate and stop.</figcaption></figure>
+    <figure class="fig">{{> phone_settings}}<figcaption>Settings for protocol, codec, quality, orientation and bitrate.</figcaption></figure>
+  </div>
+  <div class="phones second">
+    <figure class="fig">{{> phone_land_live}}<figcaption>Horizontal layout, with the controls in a side column.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band" id="privacy"><div class="wrap">
+  <span class="eyebrow">Privacy</span>
+  <h2>Your stream goes where you send it, and nowhere else.</h2>
+  <p class="sub">Kingfisher has no accounts, no ads and no analytics, and it runs no servers that receive your video.</p>
+  <ul class="checks">
+    <li><span><b>Video and audio</b> are sent only to the address you configure.</span></li>
+    <li><span><b>Your stream key</b> and custom address are encrypted on the phone with a key held in the Android Keystore.</span></li>
+    <li><span><b>No tracking.</b> The app includes no analytics, advertising or crash-reporting code.</span></li>
+    <li><span><b>No cloud backup</b> of app data, so your stream key is never copied into Android backups.</span></li>
+  </ul>
+  <p class="note">Read the full <a href="/privacy.html">privacy policy</a>.</p>
+</div></section>
+
+<section class="band alt" id="faq"><div class="wrap">
+  <span class="eyebrow">FAQ</span>
+  <h2>Questions people ask first.</h2>
+  <div class="faq">
+    <details><summary>Where do I find my YouTube stream key?</summary><div><p>In YouTube Studio, start a live stream and open its stream settings to find the stream key. Copy it into Kingfisher's Settings. Treat it like a password: anyone who has it can stream to your channel.</p></div></details>
+    <details><summary>Which protocol should I pick?</summary><div><p>Start with RTMPS, the default. If your network blocks it, try RTMP. Use HLS if you prefer segmented HTTPS uploads, and expect higher latency than with RTMP or RTMPS.</p></div></details>
+    <details><summary>My H.265 stream will not start. What should I do?</summary><div><p>Switch the codec to H.264 in Settings. H.265 requires a hardware H.265 encoder on your phone and support on the receiving server, and not every phone or account has both.</p></div></details>
+    <details><summary>Why are some lens buttons missing?</summary><div><p>Kingfisher shows only the lenses your phone reports. A phone without a telephoto camera has no 3x or 5x button, and some phones do not make the ultra wide camera available to third-party apps.</p></div></details>
+    <details><summary>Will it run on my phone?</summary><div><p>Kingfisher needs Android 8.0 or later, with a camera and a microphone. Midrange phones can stream, but sustained 1080p60 or higher resolutions heat a phone faster, so 1080p30 is a sensible starting point. Thermal protection lowers the quality automatically if the phone gets too hot.</p></div></details>
+    <details><summary>Can I stream somewhere other than YouTube?</summary><div><p>Yes. In Settings, choose Custom destination and enter an RTMP, RTMPS or HLS address. Use <code>{key}</code> in the address where your stream key belongs.</p></div></details>
+    <details><summary>Does Kingfisher need an account?</summary><div><p>No. There is nothing to sign up for. You only need a stream key from the service you stream to.</p></div></details>
+    <details><summary>Is Kingfisher made by YouTube or Google?</summary><div><p>No. Kingfisher is an independent app. It is not affiliated with or endorsed by YouTube or Google.</p></div></details>
+  </div>
+</div></section>
+
+<section class="band" id="download"><div class="wrap">
+  <span class="eyebrow">Download</span>
+  <h2>Get the latest version.</h2>
+  <p class="sub">For phones and tablets running Android 8.0 or later.</p>
+  <div id="relbar"></div>
+  <div class="dl">
+    <div class="card big">
+      <div id="apk"><p class="empty">The latest release is listed here. Turn on JavaScript to see it.</p></div>
+      <div id="notes"></div>
+      <p class="older" id="older"></p>
+    </div>
+    <div class="card">
+      <h3>At a glance</h3>
+      <ul class="meta">
+        <li id="glance-version" hidden><b>Version</b> <span></span></li>
+        <li><b>Requires</b> Android 8.0 or later</li>
+        <li><b>Permissions</b> Camera, microphone, network access, notifications</li>
+        <li><b>Licenses</b> <a href="/licenses.html">Open source notices</a></li>
+      </ul>
+    </div>
+  </div>
+  <p class="note">Android asks you to allow installs from your browser or file manager the first time you install an APK, and Play Protect may warn about apps it does not recognize. To confirm your download is intact, compare its SHA-256 checksum with the value shown above.</p>
+</div></section>
+
+</main>
+{{> footer}}
+<script src="/js/download.js" defer></script>
+</body>
+</html>

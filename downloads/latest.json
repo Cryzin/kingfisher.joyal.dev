@@ -2,7 +2,7 @@
   "releases": [
     {
       "version": "1.2",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "notes": [
         "Camera controls are now one-tap buttons down the left edge, kept clear of the camera cutout.",
         "White balance presets (Daylight, Cloudy, Shade, Incandescent, Fluorescent) replace the white balance lock.",

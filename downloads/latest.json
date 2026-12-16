@@ -1,10 +1,19 @@
 {
   "releases": [
     {
-      "version": "1.0",
+      "version": "1.1",
       "date": "2026-12-15",
-      "notes": [],
-      "file": { "name": "Kingfisher-1.0.apk", "url": "downloads/Kingfisher-1.0.apk" }
+      "notes": [
+        "Camera controls are now one-tap buttons down the left edge: brightness, exposure lock, white balance lock, focus, torch and stabilization.",
+        "Hardware encoders only. A phone without a hardware encoder for the chosen codec shows a message instead of overheating on a software encoder.",
+        "Temperature is watched while the preview is open, and the camera switches off if the phone gets very hot.",
+        "Optional screen dimming while live, after 30 seconds without a touch. Turn it off in Settings.",
+        "Lower memory use on a stalled HLS connection."
+      ],
+      "file": {
+        "name": "Kingfisher-1.1.apk",
+        "url": "downloads/Kingfisher-1.1.apk"
+      }
     }
   ]
 }

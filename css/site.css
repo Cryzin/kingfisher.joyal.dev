@@ -313,4 +313,3 @@ footer .wrap{grid-template-columns:1fr auto}
 
 .land .vb{font-size:8.5px;padding:3px 8px}
 .land .vb.stats{font-size:8px}
-@media(max-width:560px){.phone.land{transform:scale(.7);transform-origin:top center;margin:0 -75px -70px}.phones{gap:28px}}

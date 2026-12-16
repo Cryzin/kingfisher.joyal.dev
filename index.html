@@ -1,25 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-{{> head}}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#0B0D12">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/css/site.css">
+
 <title>Kingfisher: live streaming from your Android phone to YouTube</title>
 <meta name="description" content="Kingfisher is a live streaming app for Android. Stream your camera to YouTube over RTMPS, RTMP or HLS, encode with H.264 or H.265, and switch between every lens on your phone.">
-<link rel="canonical" href="https://{{domain}}/">
+<link rel="canonical" href="https://kingfisher.joyal.dev/">
 <link rel="preload" as="image" href="/img/concert-portrait.jpg" fetchpriority="high">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kingfisher">
 <meta property="og:title" content="Kingfisher: live streaming from your Android phone">
 <meta property="og:description" content="RTMPS, RTMP and HLS. H.264 and H.265. Every lens your phone has.">
-<meta property="og:url" content="https://{{domain}}/">
-<meta property="og:image" content="https://{{domain}}/img/og.png">
+<meta property="og:url" content="https://kingfisher.joyal.dev/">
+<meta property="og:image" content="https://kingfisher.joyal.dev/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="The Kingfisher logo beside the words Live streaming for Android">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kingfisher","applicationCategory":"MultimediaApplication","operatingSystem":"Android 8.0 or later","url":"https://{{domain}}/","image":"https://{{domain}}/img/logo-512.png","description":"Live streaming app for Android with RTMPS, RTMP and HLS output, H.264 and H.265 encoding."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Kingfisher","applicationCategory":"MultimediaApplication","operatingSystem":"Android 8.0 or later","url":"https://kingfisher.joyal.dev/","image":"https://kingfisher.joyal.dev/img/logo-512.png","description":"Live streaming app for Android with RTMPS, RTMP and HLS output, H.264 and H.265 encoding."}</script>
 </head>
 <body id="top">
-{{> nav}}
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top" aria-label="Main"><div class="wrap">
+  <a class="brand" href="/"><img src="/img/logo-96.png" width="34" height="34" alt="">Kingfisher</a>
+  <div class="links">
+    <a href="/#features">Features</a><a href="/#streaming">Streaming</a><a href="/#privacy">Privacy</a><a href="/#faq">FAQ</a>
+    <a class="nav-cta" href="/#download">Download</a>
+  </div>
+</div></nav>
+
 <main id="main">
 
 <header class="hero">
@@ -34,7 +51,18 @@
       <ul class="facts"><li><b>3</b> protocols</li><li><b>2</b> codecs</li><li><b>Android 8.0+</b></li><li><b>Rust</b> HLS core</li></ul>
     </div>
     <div class="herophones">
-      {{> phone_port_live}}
+      <div class="phone port" aria-hidden="true"><div class="scr">
+  <div class="vb tl"><span class="dot live"></span>LIVE 00:42:17</div>
+  <div class="vb tr"><span class="dot mint"></span>Cool</div>
+  <div class="lp"><span>0.6x</span><span class="on">1x</span><span>3x</span><span>5x</span></div>
+  <div class="dock">
+    <div class="zoom"><small>Zoom</small><div class="trk"><i class="w14"></i></div><small>1.0x</small></div>
+    <div class="tiles"><div><small>Bitrate</small>11.8 Mbps</div><div><small>Output</small>1080p60</div><div><small>Dropped</small>0</div></div>
+    <div class="cfg">RTMPS &middot; H.265 &middot; 1080p &middot; 60 fps<em>Locked</em></div>
+    <div class="btn stop">Stop streaming</div>
+  </div>
+</div></div>
+
     </div>
   </div>
 </header>
@@ -94,12 +122,50 @@
   <h2>Dark by design.</h2>
   <p class="sub">Illustrations of the app's layout, not screenshots. The preview fills the screen and the controls sit on top of it.</p>
   <div class="phones">
-    <figure class="fig">{{> phone_port_clean}}<figcaption>Full-screen preview. Tap anywhere to bring up the controls.</figcaption></figure>
-    <figure class="fig">{{> phone_port_live}}<figcaption>Controls open during a live stream: zoom, lenses, bitrate and stop.</figcaption></figure>
-    <figure class="fig">{{> phone_settings}}<figcaption>Settings for protocol, codec, quality, orientation and bitrate.</figcaption></figure>
+    <figure class="fig"><div class="phone port" aria-hidden="true"><div class="scr">
+  <div class="vb tl"><span class="dot live"></span>LIVE 00:42:17</div>
+  <div class="vb tr"><span class="dot mint"></span>Cool</div>
+  <div class="lp"><span>0.6x</span><span class="on">1x</span><span>3x</span><span>5x</span></div>
+  <div class="hint">Tap to show controls</div>
+</div></div>
+<figcaption>Full-screen preview. Tap anywhere to bring up the controls.</figcaption></figure>
+    <figure class="fig"><div class="phone port" aria-hidden="true"><div class="scr">
+  <div class="vb tl"><span class="dot live"></span>LIVE 00:42:17</div>
+  <div class="vb tr"><span class="dot mint"></span>Cool</div>
+  <div class="lp"><span>0.6x</span><span class="on">1x</span><span>3x</span><span>5x</span></div>
+  <div class="dock">
+    <div class="zoom"><small>Zoom</small><div class="trk"><i class="w14"></i></div><small>1.0x</small></div>
+    <div class="tiles"><div><small>Bitrate</small>11.8 Mbps</div><div><small>Output</small>1080p60</div><div><small>Dropped</small>0</div></div>
+    <div class="cfg">RTMPS &middot; H.265 &middot; 1080p &middot; 60 fps<em>Locked</em></div>
+    <div class="btn stop">Stop streaming</div>
+  </div>
+</div></div>
+<figcaption>Controls open during a live stream: zoom, lenses, bitrate and stop.</figcaption></figure>
+    <figure class="fig"><div class="phone port" aria-hidden="true"><div class="scr plain">
+  <div class="bar"><i class="back"></i><b>Settings</b></div>
+  <div class="card"><small>Stream key</small><div class="inp">&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;&bull;</div></div>
+  <div class="card"><small>Protocol</small><div class="seg"><span class="on">RTMPS</span><span>RTMP</span><span>HLS</span></div></div>
+  <div class="card"><small>Video codec</small><div class="seg"><span>H.264</span><span class="on">H.265</span></div></div>
+  <div class="card"><small>Resolution and frame rate</small><div class="seg s5"><span>480p</span><span>720p</span><span class="on">1080p</span><span>1440p</span><span>2160p</span></div><div class="seg"><span>24</span><span>30</span><span class="on">60</span></div></div>
+  <div class="card"><small>Orientation</small><div class="seg"><span class="on">Auto</span><span>Vertical</span><span>Horizontal</span></div></div>
+  <div class="card"><small>Bitrate</small><div class="row"><b>Custom</b><em>12000 kbps</em></div><div class="trk wide"><i class="w21"></i></div></div>
+  <div class="card"><small>Phone temperature</small><div class="row"><b>Thermal protection</b><span class="sw"></span></div></div>
+</div></div>
+<figcaption>Settings for protocol, codec, quality, orientation and bitrate.</figcaption></figure>
   </div>
   <div class="phones second">
-    <figure class="fig">{{> phone_land_live}}<figcaption>Horizontal layout, with the controls in a side column.</figcaption></figure>
+    <figure class="fig"><div class="phone land" aria-hidden="true"><div class="scr">
+  <div class="vb tl"><span class="dot live"></span>LIVE 00:42:17</div>
+  <div class="vb tr"><span class="dot mint"></span>Cool</div>
+  <div class="lp"><span>0.6x</span><span class="on">1x</span><span>3x</span><span>5x</span></div>
+  <div class="dock">
+    <div class="zoom"><small>Zoom</small><div class="trk"><i class="w14"></i></div></div>
+    <div class="tiles"><div><small>Bitrate</small>11.8 Mbps</div><div><small>Output</small>1080p60</div><div><small>Dropped</small>0</div></div>
+    <div class="cfg">RTMPS &middot; H.265</div>
+    <div class="btn stop">Stop</div>
+  </div>
+</div></div>
+<figcaption>Horizontal layout, with the controls in a side column.</figcaption></figure>
   </div>
 </div></section>
 
@@ -156,7 +222,20 @@
 </div></section>
 
 </main>
-{{> footer}}
+<footer><div class="wrap">
+  <div>
+    <p><b>Kingfisher</b>. Live streaming for Android.</p>
+    <p>Kingfisher is an independent app. It is not affiliated with or endorsed by YouTube or Google. YouTube is a trademark of Google LLC.</p>
+    <p>&copy; 2026 Kingfisher</p>
+  </div>
+  <div class="fl">
+    <a href="/privacy.html">Privacy policy</a>
+    <a href="/licenses.html">Open source licenses</a>
+    
+    
+  </div>
+</div></footer>
+
 <script src="/js/download.js" defer></script>
 </body>
 </html>

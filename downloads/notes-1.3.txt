@@ -1,0 +1,6 @@
+Mute button at the top right and a live microphone level meter.
+Choose the microphone in Settings: phone, wired or USB. Bluetooth is listed but untested.
+The screen tells you how long a reconnect took, for example Reconnected after 8 s.
+Share diagnostics in Settings sends a short event log kept only on your phone. It holds no stream key, address, video or audio.
+The look filter was rewritten to fix washed out highlights.
+Bigger camera buttons, a flashlight icon with rays when on, and white balance presets.

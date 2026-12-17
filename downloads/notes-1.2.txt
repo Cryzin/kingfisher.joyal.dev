@@ -1,0 +1,7 @@
+Camera controls are now one-tap buttons down the left edge, kept clear of the camera cutout.
+White balance presets (Daylight, Cloudy, Shade, Incandescent, Fluorescent) replace the white balance lock.
+Color looks with a strength slider: Cinematic, Moody, Warm, Vivid, Faded and Mono.
+Hardware encoders only. A phone without a hardware encoder for the chosen codec shows a message instead of overheating on a software encoder.
+Temperature is watched while the preview is open, and the camera switches off if the phone gets very hot.
+Optional screen dimming while live, after 30 seconds without a touch. Turn it off in Settings.
+Lower memory use on a stalled HLS connection.

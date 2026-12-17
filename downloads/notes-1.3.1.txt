@@ -1,0 +1,1 @@
+Fixed the Mic muted label wrapping one letter per line in landscape. It now sits on its own line under the status badges.

@@ -1,0 +1,3 @@
+Dropped connections now reconnect on their own instead of ending the stream.
+Crashes and connection failures are recorded in the diagnostics log.
+Fixed the Mic muted label wrapping one letter per line in landscape.

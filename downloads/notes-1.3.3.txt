@@ -1,0 +1,3 @@
+Face tracking: draw boxes on faces, tap one to lock focus and exposure on it.
+A tapped exposure spot now returns to the whole frame after 10 seconds.
+Off by default; boxes show on the phone only, never in the stream.

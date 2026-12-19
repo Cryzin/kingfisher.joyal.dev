@@ -1,0 +1,3 @@
+Switches in the off position are now clearly visible.
+The Face tracking exposure switch is no longer greyed out.
+One mint accent for selected states, bigger buttons, larger small text.
